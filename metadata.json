@@ -1,0 +1,5 @@
+{
+  "name": "QuestLog: Offline RPG",
+  "description": "A simple RPG adventure with a local SQLite database to save your progress.",
+  "requestFramePermissions": []
+}
